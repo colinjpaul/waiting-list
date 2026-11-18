@@ -34,9 +34,9 @@ Colin's learning plan, built into **one portfolio project** on Irish public hosp
 
 ---
 
-## Now · Finish Problem 1
+## Dropped · Problem 1 (log parser)
 
-- [ ] **P1** Test-log parser (`practice/p01_log_parser.py`): round `total_time` once after the loop, remove the debugging `print`, fix the expected values in the other two tests, add an edge-case test for a valid `SKIPPED` line (decide first: should it count in `skipped_lines`?). Run `pytest -v`, commit, then get an interviewer-style review.
+- ~~**P1** Test-log parser~~ — dropped 18 Nov 2026 (nearly finished: 4 tests passing, only a SKIPPED test left). The code stays in `practice/` as is.
 
 ## Next · SQL on the waiting list data (side project until 4 Dec)
 

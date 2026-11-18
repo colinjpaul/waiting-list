@@ -65,3 +65,5 @@ Colin also plans with Claude in the desktop app. That chat can't talk to this on
   - Done: rounding once after the loop; `empty_lines` added (blank or whitespace-only lines counted separately from garbage); expected values fixed (4.6, 8.3); all 4 tests pass.
   - Print removed and docstring updated (13 Nov, 15:23). Left for "done": decide how a valid `SKIPPED` line should count (currently goes into `skipped_lines` with garbage, and its time is added) and add one test that proves it. `test_my_edge_case` currently duplicates test 3 (`LINES[0:6]` is the whole list).
   - Interview talking points (optional): `"1.2"[:-1]` silently gives `1.` if the `s` is missing; magic numbers 6/4/3/5; comments that repeat the code; shared `LINES` slices are fragile and whole-dict asserts break when a key is added.
+- **2026-11-18 · Log parser dropped**
+  - Colin has dropped P1 (log parser). Don't bring it up or suggest finishing it; the code stays in `practice/` as is. The next waiting-list step is S1 (load the specialty CSV into SQLite), when he picks the project up again. The Power BI course is the main focus until 4 Dec.
