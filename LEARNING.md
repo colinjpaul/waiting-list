@@ -43,7 +43,7 @@ Colin's learning plan, built into **one portfolio project** on Irish public hosp
 Python loads the data; the questions are answered in SQL. Save each good query as a `.sql` file in `sql/` with a comment saying what it answers.
 
 - [x] **PS0** First look in `notebooks/01_explore.ipynb`: commas in numbers fixed (`thousands=","`), `ArchiveDate` converted, latest month filtered. (Its open questions move to S2–S4.)
-- [ ] **S1** Load the outpatient-by-specialty CSV into SQLite (`data/waiting.db`, ignored by git) with a short Python script. Check the row count matches the CSV.
+- [ ] **S1** Load the outpatient-by-specialty CSV into SQLite (`data/waiting.db`, ignored by git). Check the row count matches the CSV. In December, do it without Python using DB Browser for SQLite (File → Import → Table from CSV); a short Python loading script can replace it from January.
 - [ ] **S2** Investigate the duplicate Adult rows found on 11 Nov (e.g. Breast Surgery 994 and 4,511 in January) with `GROUP BY … HAVING COUNT(*) > 1`. Find out why before summing anything. Note the answer in `NOTES.md`.
 - [ ] **S3** Which specialty waits longest? Most people in the 18+ months band in the latest month. Decide: combine adult + child, or keep separate.
 - [ ] **S4** Is the list up or down over the year? Total per month, then month-on-month change with `LAG()`.
@@ -70,7 +70,7 @@ Focus: strings, lists, dicts, comprehensions, functions, error handling, then cl
 - [ ] **A1** NTPF downloader with `requests`, saving to `data/raw/`.
 - [ ] **A2** Retry wrapper, tested with a mocked response so tests never hit the real site.
 - [ ] **A3** Small Dash app, "How long will I wait?": pick a specialty to see the time bands and the trend.
-- [ ] **A4** Run pytest from a script with `subprocess` and parse its output into a summary (builds on P1).
+- [ ] **A4** Run pytest from a script with `subprocess` and parse its output into a summary.
 - [ ] **A5** Playwright tests for the app: page loads, picking a specialty updates the numbers, the chart renders. `get_by_role` / `get_by_test_id` locators and `expect()`.
 - [ ] **A6** GitHub Actions: install, run unit and data-quality tests, start the app, run Playwright, upload a trace on failure. Status badge in the README.
 - [ ] **A7** README: what it does, screenshot, key findings, how the tests are organised, what was learned.
