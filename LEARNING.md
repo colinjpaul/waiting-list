@@ -13,12 +13,13 @@ Colin's learning plan, built into **one portfolio project** on Irish public hosp
 | When | Course | Feeds into |
 |---|---|---|
 | Now → 4 Dec 2026 | eCollege *Introduction to Power BI* (access ends 8 Dec) | B1–B2 below |
-| After Power BI | ICT Skillnet *Data Analytics Essentials* (SQL) | S-steps below |
-| From 7 Dec 2026 | PCAP Python (eCollege) | Python track below |
+| December 2026, slow pace | Cisco *Data Analytics Essentials* via ICT Skillnet (Excel, SQL, Tableau; self-paced) | S-steps below |
+| New year 2027 | PCAP Python (eCollege): deferred, re-enrol for a 2027 intake | Python track below |
 
 ## How the time is used
 
 - **At Colin's own pace. No fixed timetable, no deadlines** apart from the courses above.
+- **December 2026 is low-pressure (decided 30 Nov):** finish Power BI by 8 Dec, then a slow start on Data Analytics Essentials. **No Python until the new year.** If the waiting list comes up in December, keep it Python-free (Excel PivotTable or Power BI on the CSV).
 - **Main focus until 4 Dec: the Power BI course.** The waiting list is the side project: short sessions on the next S-step when there's energy. Skipping a day is fine.
 - Finish one thing before opening another: close out P1 (log parser) first.
 - **Progress checklist:** the Learning path panel of Colin's *Daily Board* mirrors this file. Step IDs match it.
@@ -55,7 +56,7 @@ Python loads the data; the questions are answered in SQL. Save each good query a
 - [ ] **B1** Load the cleaned data (or the S-step query results) into Power BI Desktop on the Windows laptop, using Transform Data (Power Query) for the cleaning.
 - [ ] **B2** A one-page dashboard: waits by time band per specialty, trend over the year, Cork hospitals. Screenshot for the README.
 
-## Python track (alongside PCAP from 7 Dec)
+## Python track (from January 2027, alongside PCAP when re-enrolled)
 
 Focus: strings, lists, dicts, comprehensions, functions, error handling, then classes and pytest.
 

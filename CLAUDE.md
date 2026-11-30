@@ -67,3 +67,6 @@ Colin also plans with Claude in the desktop app. That chat can't talk to this on
   - Interview talking points (optional): `"1.2"[:-1]` silently gives `1.` if the `s` is missing; magic numbers 6/4/3/5; comments that repeat the code; shared `LINES` slices are fragile and whole-dict asserts break when a key is added.
 - **2026-11-18 · Log parser dropped**
   - Colin has dropped P1 (log parser). Don't bring it up or suggest finishing it; the code stays in `practice/` as is. The next waiting-list step is S1 (load the specialty CSV into SQLite), when he picks the project up again. The Power BI course is the main focus until 4 Dec.
+- **2026-11-30 · Python paused until the new year (this note wins over anything above that conflicts)**
+  - December is a low-pressure month after a tough year: finish the Power BI course (ends 8 Dec), then a slow, no-pressure start on Cisco Data Analytics Essentials. PCAP is deferred to a 2027 intake.
+  - **Don't suggest Python work before January 2027**, including S1 (the Python loading script). If Colin opens the waiting list in December, keep it Python-free: the Excel PivotTable look at the duplicate Adult rows, or loading the CSV into Power BI.
