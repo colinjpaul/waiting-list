@@ -21,7 +21,6 @@ Colin's learning plan, built into **one portfolio project** on Irish public hosp
 - **At Colin's own pace. No fixed timetable, no deadlines** apart from the courses above.
 - **December 2026 is low-pressure (decided 30 Nov):** finish Power BI by 8 Dec, then a slow start on Data Analytics Essentials. **No Python until the new year.** If the waiting list comes up in December, keep it Python-free (Excel PivotTable or Power BI on the CSV).
 - **Main focus until 4 Dec: the Power BI course.** The waiting list is the side project: short sessions on the next S-step when there's energy. Skipping a day is fine.
-- Finish one thing before opening another: close out P1 (log parser) first.
 - **Progress checklist:** the Learning path panel of Colin's *Daily Board* mirrors this file. Step IDs match it.
 
 ## How to help (for Claude in VS Code)
