@@ -1,30 +1,27 @@
 # The Waiting List
 
-Colin's main project and learning plan (from 2026-10-29): interview-ready Python at senior SDET level, built into a "How long will I wait?" app on Irish public hospital waiting list data (NTPF open data). It uses Python, pandas, pytest data-quality tests, Dash, Playwright and GitHub Actions, so it shows both QA and data skills. Getting a job is the priority. `back_in_bounds` is paused.
+Colin's portfolio project on Irish public hospital waiting-list data (NTPF open data), done with **Microsoft tools and basic SQL**: Excel, Power BI (Power Query, DAX, report design) and SQLite via DB Browser. The end goal is a one-page Power BI report plus a README with the findings, for admin, public-sector and Power BI / reporting analyst roles. **No Python** (dropped 4 Dec 2026); the old Python work is in `archive/`.
 
 ## Learning plan
 
-Read **LEARNING.md** at the start of a session and follow its "How to help" section. Step IDs (PS0, D1, A1, M1…) match the Learning path checklist on Colin's Daily Board.
+Read **LEARNING.md** at the start of a session and follow its "How to help" section. Step IDs (S1–S6, B1–B2, C1) match the Learning path on Colin's Daily Board.
 
 How to help, in short:
-- Each day has two optional parts (see the 2026-11-02 note below): a QA or data Python puzzle in the morning (9:30–10:30), then a project step or job search in the afternoon (2:30–3:30). Skipping either is fine.
-- Daily problem: Colin writes it **without AI**. Give the problem statement and examples only, then review his solution like an interviewer.
-- Project steps: teach, don't just do. Explain the concept, let Colin write the code, then review it.
-- Ask where he's up to and check `NOTES.md`, `practice/` and the notebooks first.
-- Keep explanations plain and concrete; he's rebuilding Python fluency and learning pandas from the basics.
-- Encourage a line in `NOTES.md` for each finding, cleaning decision or practice problem.
+- At Colin's own pace, no deadlines. Keep sessions short and encouraging.
+- **Hints, not answers.** Colin writes his own SQL, Excel formulas and DAX; give hints and questions, then review.
+- Keep explanations plain and concrete.
+- Encourage a line in `NOTES.md` for each finding or cleaning decision.
+- Don't suggest Python, pandas, pytest, the app or CI.
 
 ## Where things live
 
-Colin works in three places. Keep them separate:
-
-- **VS Code (here): the learning.** Morning block 9:30–10:30: the daily no-AI problem. Afternoon block 2:30–3:30: one project step. When Colin says "start today's session" in the morning, read `LEARNING.md`, `NOTES.md` and `practice/`, tell him where he's up to, and give today's problem. In the afternoon, pick up the next project step.
-- **The repo: the single record of progress.** Plan in `LEARNING.md`, findings and practice results in `NOTES.md`, code in `practice/` and `notebooks/`. If it isn't in the repo, it didn't happen.
-- **The "New Job" project in the Claude desktop app: the job search.** Until January this is reactive: a quick look at alerts over coffee at 8:30, and applications only when something strong turns up (see the 2026-11-02 note). LinkedIn, CVs, cover letters, applications, company-specific interview prep, and bigger decisions about focus. Decisions there that change the learning plan land here as handoff notes below.
+- **VS Code (here):** editing `README.md` and `NOTES.md`, writing `.sql` files, and committing to GitHub. The analysis itself happens in Excel, Power BI Desktop (Windows laptop) and DB Browser for SQLite.
+- **The repo: the single record of progress.** Plan in `LEARNING.md`, findings in `NOTES.md`, queries in `sql/`, the Power BI file and screenshots in `powerbi/`. Raw CSVs stay out of git (`data/raw/`). Old Python work in `archive/`.
+- **The "New Job" project in the Claude desktop app:** planning, the job search and bigger decisions. Decisions there that change the plan land here as handoff notes below.
 
 ## Handoff notes (from Colin's planning chat in the Claude desktop app)
 
-Colin also plans with Claude in the desktop app. That chat can't talk to this one, so notes land here.
+Colin also plans with Claude in the desktop app. That chat can't talk to this one, so notes land here. **Newest note wins.** Notes before 4 Dec 2026 are history from the old Python plan; paths like `practice/` and `notebooks/` are now under `archive/`.
 
 - **2026-10-28 · PS0 started**
   - Repo set up: `data/raw/`, `notebooks/01_explore.ipynb`, `NOTES.md`, `requirements.txt`, `.venv` kernel.
@@ -76,3 +73,5 @@ Colin also plans with Claude in the desktop app. That chat can't talk to this on
   - Colin is letting programming go and focusing on Microsoft tools: Excel, Power BI (Power Query, DAX, report design) and basic SQL. Don't suggest Python, pandas, pytest, the app or CI. LEARNING.md is updated.
   - The waiting list is done in Excel, Power BI and SQL (DB Browser for SQLite). PL-300 is an optional 2027 step.
   - eCollege Power BI access now runs to 15 Dec.
+- **2026-12-04 (later) · repo tidied**
+  - `practice/`, `notebooks/` and `requirements.txt` moved to `archive/`. This file's header and the README rewritten for the Microsoft path. Power BI files go in `powerbi/`, queries in `sql/`.
