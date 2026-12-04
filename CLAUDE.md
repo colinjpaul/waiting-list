@@ -72,3 +72,7 @@ Colin also plans with Claude in the desktop app. That chat can't talk to this on
   - **Don't suggest Python work before January 2027**, including S1 (the Python loading script). If Colin opens the waiting list in December, keep it Python-free: the Excel PivotTable look at the duplicate Adult rows, or loading the CSV into Power BI.
 - **2026-11-30 (later) · PCAP dropped (this note wins over anything above that conflicts)**
   - Colin has dropped PCAP altogether. Don't suggest it or re-enrolling. From January 2027 he continues learning at his own pace: the waiting list, with some related Python.
+- **2026-12-04 · Microsoft path, Python dropped (this note wins over anything above that conflicts)**
+  - Colin is letting programming go and focusing on Microsoft tools: Excel, Power BI (Power Query, DAX, report design) and basic SQL. Don't suggest Python, pandas, pytest, the app or CI. LEARNING.md is updated.
+  - The waiting list is done in Excel, Power BI and SQL (DB Browser for SQLite). PL-300 is an optional 2027 step.
+  - eCollege Power BI access now runs to 15 Dec.
