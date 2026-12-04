@@ -18,3 +18,5 @@
 ## 11 Nov 2026:  back to waiting list data
 - Set up on the Windows laptop (data re-downloaded, .venv kernel). Found duplicate Adult rows per specialty per month (e.g. Breast Surgery 994 and 4,511 in Jan): find out why before summing.”
 
+## 4 Dec 2026: change of approach. 
+- Dropped Python. Doing the waiting list in Excel, Power BI and SQL (DB Browser). Next: S1, load the specialty CSV into SQLite.
