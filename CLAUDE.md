@@ -75,3 +75,5 @@ Colin also plans with Claude in the desktop app. That chat can't talk to this on
   - eCollege Power BI access now runs to 15 Dec.
 - **2026-12-04 (later) · repo tidied**
   - `practice/`, `notebooks/` and `requirements.txt` moved to `archive/`. This file's header and the README rewritten for the Microsoft path. Power BI files go in `powerbi/`, queries in `sql/`.
+- **2026-12-08 · learning off after Power BI**
+  - Colin finishes the Power BI course this week, then switches off learning until January. Cisco Data Analytics Essentials moves to January 2027. Don't suggest learning or waiting-list steps before then.
