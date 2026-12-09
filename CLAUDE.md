@@ -79,3 +79,5 @@ Colin also plans with Claude in the desktop app. That chat can't talk to this on
   - Colin finishes the Power BI course this week, then switches off learning until January. Cisco Data Analytics Essentials moves to January 2027. Don't suggest learning or waiting-list steps before then.
 - **2026-12-09 · gentle Cisco start before Christmas**
   - Power BI by 15 Dec, then a gentle start on Cisco Data Analytics Essentials 16–18 Dec. Christmas break from 18 Dec; learning properly from January. Still no waiting-list steps before January.
+- **2026-12-09 (later) · Power BI access extended to 19 Dec**
+  - Aim to finish by Fri 18 Dec. The Cisco start 16–18 Dec is optional; it properly starts in January.

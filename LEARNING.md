@@ -14,14 +14,14 @@ Colin's learning plan, built into **one portfolio project** on Irish public hosp
 
 | When | Course | Feeds into |
 |---|---|---|
-| Now → mid-Dec 2026 | eCollege *Introduction to Power BI* (access, and the eCollege Office 365 account, end 15 Dec; extension to 18 Dec requested 9 Dec) | B1–B2 below |
+| Now → mid-Dec 2026 | eCollege *Introduction to Power BI* (access, and the eCollege Office 365 account, extended to 19 Dec on 9 Dec; aim to finish by Fri 18 Dec) | B1–B2 below |
 | Gentle start 16–18 Dec 2026, properly from January 2027 | Cisco *Data Analytics Essentials* via ICT Skillnet (Excel, SQL, Tableau; self-paced) | S-steps below |
 | 2027, optional | PL-300 *Microsoft Power BI Data Analyst* (Microsoft certification) | B-steps below |
 
 ## How the time is used
 
 - **At Colin's own pace. No fixed timetable, no deadlines** apart from the courses above.
-- **December 2026 is low-pressure (decided 30 Nov):** finish Power BI by 15 Dec, then a gentle start on Data Analytics Essentials 16–18 Dec, Christmas break from 18 Dec, properly from January (decided 9 Dec). **No Python (dropped 4 Dec).** The waiting list is done in Excel, Power BI and SQL (DB Browser for SQLite).
+- **December 2026 is low-pressure (decided 30 Nov):** finish Power BI by 18 Dec (access to 19 Dec), with an optional early look on Data Analytics Essentials 16–18 Dec, Christmas break from 18 Dec, properly from January (decided 9 Dec). **No Python (dropped 4 Dec).** The waiting list is done in Excel, Power BI and SQL (DB Browser for SQLite).
 - **Main focus until mid-December: the Power BI course.** The waiting list is the side project: short sessions on the next S-step when there's energy. Skipping a day is fine.
 - **Progress checklist:** the Learning path panel of Colin's *Daily Board* mirrors this file. Step IDs match it.
 
