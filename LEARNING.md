@@ -14,7 +14,7 @@ Colin's learning plan, built into **one portfolio project** on Irish public hosp
 
 | When | Course | Feeds into |
 |---|---|---|
-| Now → mid-Dec 2026 | eCollege *Introduction to Power BI* (access, and the eCollege Office 365 account, end 15 Dec) | B1–B2 below |
+| Now → mid-Dec 2026 | eCollege *Introduction to Power BI* (access, and the eCollege Office 365 account, end 15 Dec; extension to 18 Dec requested 9 Dec) | B1–B2 below |
 | Gentle start 16–18 Dec 2026, properly from January 2027 | Cisco *Data Analytics Essentials* via ICT Skillnet (Excel, SQL, Tableau; self-paced) | S-steps below |
 | 2027, optional | PL-300 *Microsoft Power BI Data Analyst* (Microsoft certification) | B-steps below |
 
