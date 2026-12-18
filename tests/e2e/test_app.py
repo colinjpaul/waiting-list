@@ -9,7 +9,7 @@ from playwright.sync_api import Page, expect
 pytestmark = pytest.mark.e2e
 
 
-@pytest.mark.skip(reason="W1: un-skip once the app is running (python app.py)")
+#@pytest.mark.skip(reason="W1: un-skip once the app is running (python app.py)")
 def test_title_is_shown(page: Page):
     """W1: the smallest useful test: the app loads and shows its title.
 

@@ -20,3 +20,14 @@
 
 ## 4 Dec 2026: change of approach. 
 - Dropped Python. Doing the waiting list in Excel, Power BI and SQL (DB Browser). Next: S1, load the specialty CSV into SQLite.
+
+## 18 Dec 2026: new plan + S1 by hand
+- Change of approach: waiting list is now my SQL + Python project and QA test lab
+  (SQL → pytest → Dash → Playwright → CI, plus agents). Skeleton in place, CI green.
+- First Playwright test passing locally (page title).
+- S1 by hand: imported the CSV into DB Browser as op_specialty_raw.
+  Row count matches the CSV (709). Query saved in sql/s1_row_count.sql.
+- Problems spotted in Browse Data:
+  - Column names have spaces and symbols. Rename them for easier reference (e.g. m0_6).
+  - Total sorts as text, not as numbers, because of the commas. The Python script has to strip them and store numbers.
+  - Dates are day-first text, so they won't sort correctly. Store them as yyyy-mm-dd.

@@ -5,4 +5,4 @@
 -- Table: op_specialty(archive_date, adult_child, speciality,
 --                     m0_6, m6_12, m12_18, m18_plus, total)
 
--- your query here
+SELECT COUNT(*) FROM op_specialty_raw;
