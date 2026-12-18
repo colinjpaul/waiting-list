@@ -224,3 +224,9 @@ data/.DS_Store
 # Project
 data/raw/
 .DS_Store
+
+# Built by scripts/build_db.py, never committed
+data/*.db
+
+# Playwright traces and screenshots
+test-results/

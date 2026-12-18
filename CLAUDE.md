@@ -1,23 +1,23 @@
 # The Waiting List
 
-Colin's portfolio project on Irish public hospital waiting-list data (NTPF open data), done with **Microsoft tools and basic SQL**: Excel, Power BI (Power Query, DAX, report design) and SQLite via DB Browser. The end goal is a one-page Power BI report plus a README with the findings, for admin, public-sector and Power BI / reporting analyst roles. **No Python** (dropped 4 Dec 2026); the old Python work is in `archive/`.
+Colin's portfolio project on Irish public hospital waiting-list data (NTPF open data). Since 18 Dec 2026 it is both his **SQL project** and his **QA test lab**: NTPF CSVs → SQLite → saved SQL queries (`sql/`) → a Dash app → tests (pytest data-quality tests and Playwright) → GitHub Actions CI. Power BI is an optional extra on the same SQL results. The old Python work (PS0, P1) stays in `archive/`.
 
 ## Learning plan
 
-Read **LEARNING.md** at the start of a session and follow its "How to help" section. Step IDs (S1–S6, B1–B2, C1) match the Learning path on Colin's Daily Board.
+Read **LEARNING.md** at the start of a session and follow its "How to help" section. Step IDs (S1–S6, T1–T4, U1–U4, W1–W5, C1–C2, A1–A3) match the Learning plan on Colin's Daily Board.
 
 How to help, in short:
 - At Colin's own pace, no deadlines. Keep sessions short and encouraging.
-- **Hints, not answers.** Colin writes his own SQL, Excel formulas and DAX; give hints and questions, then review.
+- **Hints, not answers.** Colin writes his own SQL, tests and code; give hints and questions, then review like an interviewer.
 - Keep explanations plain and concrete.
 - Encourage a line in `NOTES.md` for each finding or cleaning decision.
-- Don't suggest Python, pandas, pytest, the app or CI.
+- If Colin has a QA interview coming up, follow his lead and work on the layer that job spec needs.
 
 ## Where things live
 
-- **VS Code (here):** editing `README.md` and `NOTES.md`, writing `.sql` files, and committing to GitHub. The analysis itself happens in Excel, Power BI Desktop (Windows laptop) and DB Browser for SQLite.
-- **The repo: the single record of progress.** Plan in `LEARNING.md`, findings in `NOTES.md`, queries in `sql/`, the Power BI file and screenshots in `powerbi/`. Raw CSVs stay out of git (`data/raw/`). Old Python work in `archive/`.
-- **The "New Job" project in the Claude desktop app:** planning, the job search and bigger decisions. Decisions there that change the plan land here as handoff notes below.
+- **VS Code (here):** writing `.sql` files, tests, the Dash app, `README.md` and `NOTES.md`, and committing to GitHub. DB Browser for SQLite is handy for trying queries; Power BI Desktop (Windows laptop) is optional.
+- **The repo: the single record of progress.** Plan in `LEARNING.md`, findings in `NOTES.md`, queries in `sql/`, tests in `tests/`, the app in `app.py`, optional Power BI files in `powerbi/`. Raw CSVs stay out of git (`data/raw/`). Old Python work in `archive/`.
+- **The "Career" project in the Claude app:** planning, the job search and bigger decisions. Decisions there that change the plan land here as handoff notes below.
 
 ## Handoff notes (from Colin's planning chat in the Claude desktop app)
 
@@ -81,3 +81,13 @@ Colin also plans with Claude in the desktop app. That chat can't talk to this on
   - Power BI by 15 Dec, then a gentle start on Cisco Data Analytics Essentials 16–18 Dec. Christmas break from 18 Dec; learning properly from January. Still no waiting-list steps before January.
 - **2026-12-09 (later) · Power BI access extended to 19 Dec**
   - Aim to finish by Fri 18 Dec. The Cisco start 16–18 Dec is optional; it properly starts in January.
+- **2026-12-18 · SQL + QA test lab (decided in the Claude planning chat; this note wins over anything above that conflicts)**
+  - Back in Bounds is archived (it repeated what Arccos already does). The waiting list replaces it as Colin's Python / pytest / Playwright learning project, alongside SQL.
+  - Python, pytest, a Dash app, Playwright and CI are back in scope **for this project** (this replaces the 4 Dec "no Python" note). LEARNING.md was rewritten today with five layers: SQL (S1–S6), data-quality tests (T1–T4), Dash (U1–U4), Playwright (W1–W5), CI and README (C1–C2).
+  - QA job strategy is unchanged: keep applying and prepare for each role from its job spec. When a role comes up, jump to the layer it needs that week.
+  - Christmas break until 3 Jan 2027: don't suggest steps before then. First step in January: S1.
+- **2026-12-18 (later) · Layer 6: agents, and a skeleton for every layer**
+  - The repo now has a shell for every layer (sql/, scripts/build_db.py, waiting_list/db.py, app.py, tests/, tests/e2e/, agents/). Stubs raise NotImplementedError or are skipped; `pytest` lists the open steps.
+  - Layer 6 (A1–A3) is about learning how agents work in a real team. Rules are in `AGENT_LOG.md`.
+  - **When Colin gives you a ticket-style agent task (A1)** — a goal, a "done when" command and what not to touch — do the work yourself on the branch he names, run the "done when" command, and summarise what you changed so he can log it. This is the one exception to "hints, not answers".
+  - **Never do an S, T, U or W step, or A2's agent code, as an agent task.** If a ticket would complete one of those, stop and say so.

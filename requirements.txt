@@ -1,0 +1,8 @@
+# The Waiting List: SQL project and QA test lab
+# Install into the project's .venv:  pip install -r requirements.txt
+# Then, once, for Playwright:        playwright install chromium
+
+dash>=2.17          # Layer 3: the app (brings plotly with it)
+pytest>=8.0         # Layer 2 and 4: test runner
+pytest-playwright>=0.5   # Layer 4: browser tests
+anthropic>=0.40      # Layer 6 (A2): the data-question agent
