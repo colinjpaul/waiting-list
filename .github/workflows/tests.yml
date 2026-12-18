@@ -1,0 +1,36 @@
+# Layer 5 (C1): run the tests on every push.
+# Today every test is skipped, so this goes green straight away. It turns
+# into a real check as you un-skip tests. C1 adds the Playwright steps.
+name: tests
+
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Data quality tests (Layer 2)
+        run: pytest -m data
+
+      # C1, once W1 is done:
+      # - name: Install Playwright browser
+      #   run: playwright install --with-deps chromium
+      # - name: Browser tests (Layer 4)
+      #   run: pytest -m e2e --tracing retain-on-failure
+      # - name: Keep traces when something fails
+      #   if: failure()
+      #   uses: actions/upload-artifact@v4
+      #   with:
+      #     name: playwright-traces
+      #     path: test-results/
